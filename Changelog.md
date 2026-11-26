@@ -1,3 +1,54 @@
+## 0.16.1 (2026-11-26)
+- Lexington Passage: ceiling lowered to 15 ft, beam bands every 20 ft and brass dome pendants (models).
+- The dado no longer runs across the Graybar, Hyatt, Market and Transit Museum store doorways.
+- Level map labels every chamber.
+- Nav mesh regenerated.
+
+## 0.16.0 (2026-11-26)
+- Grand Hyatt entrance: a door in Lexington Passage's north wall leads up a short stair into a glass-roofed atrium lobby with a fountain, reception desk and planters.
+- Nav mesh regenerated.
+
+## 0.15.0 (2026-11-26)
+- Track 61: past a chain-link fence at the north end of the lower-level tracks, a dim platform and two tracks run on to the old freight elevator, with a steel car standing on Track 61.
+- Nav mesh regenerated.
+
+## 0.14.0 (2026-11-26)
+- Grand Central Madison: a gate in the dining concourse's south wall opens on a four-lane escalator bank dropping 118 ft in two runs to a low modern concourse 140 ft below the main floor, with an LIRR track edge and a waiting car.
+- The concourse end windows' mullion grids are now a texture (frees vertex budget for new rooms).
+- Nav mesh regenerated.
+
+## 0.13.0 (2026-11-26)
+- One Vanderbilt link: the west floor arch opens on a link corridor and an escalator run rising 20 ft to a tall lobby with a glass wall over the Vanderbilt Avenue doors.
+- Nav mesh regenerated.
+
+## 0.12.0 (2026-11-26)
+- Transit Museum store: Vanderbilt Hall's pedimented east door now opens on a small museum shop with lit shelving, glass cases, a counter and the cab end of a vintage subway car.
+- Nav mesh regenerated.
+
+## 0.11.0 (2026-11-25)
+- The Campbell: behind the west balcony's south arch, John W. Campbell's old office as a bar: painted beams on gilt corbels, a big leaded window over the bar, a stone fireplace, a green banquette and sconces.
+- Nav mesh regenerated.
+
+## 0.10.0 (2026-11-25)
+- Grand Central Market: through a brass-framed door off Lexington Passage, a 240 ft market hall with open counters and glass cases along both walls, drum pendants down the aisle, a raised centre dome with a chandelier, and Lexington Avenue doors at the east end.
+- Nav mesh regenerated.
+
+## 0.9.0 (2026-11-25)
+- Graybar Passage: north off Lexington Passage, five groin-vaulted cream bays with a brass chandelier in each, pilasters with gold capitals, two glass kiosks and lit doors at the north end.
+- Nav mesh regenerated.
+
+## 0.8.0 (2026-11-25)
+- Lexington Passage: the doors behind the concourse's east floor arch now open on a 200 ft shop-lined passage (coffered ceiling, brass pendant lamps, lit shop fronts) ending at the Lexington Avenue doors.
+- Lower-level tracks detail: platforms raised for a 15 ft ceiling, gate lamps. 0.7.0 had shipped the earlier blockout build by mistake (a failed vbsp run went unnoticed); 0.8.0 carries the real one.
+- Nav mesh regenerated.
+
+## 0.7.0 (2026-11-25)
+- Lower-level track platforms: TRACK 108 and TRACK 112 gates in the dining concourse's north wall lead down short sloped passages to a second train shed under the upper one, with three island platforms, six tracks, riveted columns, a low steel ceiling and a waiting car.
+- Nav mesh regenerated to cover the new level.
+
+## 0.6.1 (2026-11-25)
+- Nav mesh shipped (maps/gm_grand_central.nav, 1,268 areas from nav_generate), so nextbots and NPCs can walk the map. tools/nav.sh regenerates it after a compile.
+
 ## 0.6.0 (2026-11-24)
 
 - The Biltmore Room: a marble doorway in the northwest of the concourse north wall opens into the old arrival room, 40 x 80 ft, with cream marble walls and floor, a beamed ceiling with a dentil cornice, brass sconces, the arrivals board (dark glass in a brass frame) and a railed escalator well.
