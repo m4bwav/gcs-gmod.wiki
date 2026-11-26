@@ -1,3 +1,30 @@
+## 0.18.2 (2026-11-26)
+- Dining concourse: new shop-front glass, and every pylon has a plinth, gold band and cream capital.
+- Dining concourse: the information booth is rebuilt with a stone counter, a brass-framed glass ring, a gold cornice and lights inside, under the clock column.
+- Oyster Bar: the entrance has open oak doors with leaded glass and brass kick plates, and leaded side lights.
+
+## 0.18.1 (2026-11-26)
+- Graybar Passage: the kiosks are newsstands, magazine racks behind lit glass.
+- Biltmore Room: a Tiffany-style wall clock above the arrivals board.
+- Grand Central Market: the display window bows into Lexington Passage, shows lit market stalls and has a brass guard rail.
+- Upper platforms: the cars have M7 sides (stainless panels, windows, sliding doors, MTA roundel).
+
+## 0.18.0 (2026-11-26)
+- Grand Central Market: the passage door is a storefront with lit glass side lights.
+- Lexington Passage: shop windows with lit shelves of goods.
+- Grand Central Madison: mosaic mural, a lit shop band, floor bands, and stainless escalators with dark steps and black handrails.
+- Graybar Passage: grey ashlar stone walls, lit kiosks with bronze roofs.
+
+## 0.17.1 (2026-11-26)
+- Lexington Passage: navy blade sign.
+- The Campbell: new surfaces (wood, panelled ceiling).
+- Grand Central Market: gold door sign, and the Root Chandelier (a model of silver branching roots with crystal drops) in the dome.
+
+## 0.17.0 (2026-11-26)
+- Biltmore Room: split-flap lettering on the arrivals board.
+- Graybar Passage: painted vaults (pale sky, gold ribs on the groins, star wreaths).
+- Grand Central Madison: white enamel wall panels, slatted light ceilings, a pale terrazzo floor and two LIRR departure screens.
+
 ## 0.16.1 (2026-11-26)
 - Lexington Passage: ceiling lowered to 15 ft, beam bands every 20 ft and brass dome pendants (models).
 - The dado no longer runs across the Graybar, Hyatt, Market and Transit Museum store doorways.
