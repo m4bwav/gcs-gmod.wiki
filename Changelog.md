@@ -1,3 +1,20 @@
+## 0.19.0 (2026-11-26)
+- Main Concourse: wall stone less yellow, closer to the photos.
+- Whispering Gallery: brighter, cooler lights and a lighter floor; its west side opens into the Oyster Bar through a wide stone arch with the OYSTER BAR band hung in it.
+- Nav mesh rebuilt (1,495 areas).
+
+## 0.18.5 (2026-11-26)
+- Concourse colour pass against photos: carved tympanum relief over the lunette glass, honey-tan walls and darker cream marble, grey floor marble, dark bronze window muntins, cooler and dimmer end-window light and chandelier fill, lower bloom.
+
+## 0.18.4 (2026-11-26)
+- Main Concourse: a row of lit bulbs runs along the cornice under the vault, with the brackets painted into its frieze.
+- Main Concourse: the lunettes in the vault show blue-grey glass behind a fine bronze grille.
+
+## 0.18.3 (2026-11-26)
+- Track platforms: backlit ad boxes on the shed walls and hanging at each platform head.
+- Track platforms, upper and lower: the brass railings round the track ends are turned-post models.
+- Grand Central Market: the door's side lights show the lit market stalls inside.
+
 ## 0.18.2 (2026-11-26)
 - Dining concourse: new shop-front glass, and every pylon has a plinth, gold band and cream capital.
 - Dining concourse: the information booth is rebuilt with a stone counter, a brass-framed glass ring, a gold cornice and lights inside, under the clock column.
